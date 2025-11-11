@@ -1,0 +1,48 @@
+    .profile-img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border: 5px solid #E6A6B0;
+    }
+
+    .section-title {
+    color: #7B2C3B;
+    border-bottom: 2px solid #E6A6B0;
+    display: inline-block;
+    padding-bottom: 4px;
+    margin-bottom: 15px;
+    }
+
+    a.btn:hover {
+    background-color: #E6A6B0;
+    color: white;
+    }
+
+/* === GALERÍA DE IMÁGENES (CORREGIDA) === */
+.galeria-contenedor {
+  width: 150px !important;   /* tamaño fijo */
+  height: 100px !important;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+.galeria-img {
+  width: 150px !important;   /* fuerza el mismo ancho */
+  height: 100px !important;  /* fuerza el mismo alto */
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.galeria-img:hover {
+  transform: scale(1.05);
+}
+
+
+
